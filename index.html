@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Drum Revolution — Taiko | San Francisco Bay Area</title>
+<title>Drum Revolution LUM 来夢 — Taiko | San Francisco Bay Area</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Serif+JP:wght@400;700;900&family=Space+Mono:wght@400;700&family=Kaisei+Tokumin:wght@700;800&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -144,7 +144,7 @@
     position: relative;
     z-index: 2;
     text-align: center;
-    padding: 0 24px;
+    padding: 100px 24px 120px;
   }
 
   .hero-kana {
@@ -161,7 +161,7 @@
 
   .hero-title {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: clamp(72px, 14vw, 200px);
+    font-size: clamp(64px, 11vw, 150px);
     line-height: 0.85;
     letter-spacing: -0.02em;
     background: linear-gradient(160deg, var(--cream) 30%, rgba(245,237,216,0.5) 100%);
@@ -177,6 +177,23 @@
     color: var(--red);
     -webkit-text-fill-color: var(--red);
     display: block;
+  }
+
+  .hero-title .lum {
+    display: block;
+    color: var(--cream);
+    -webkit-text-fill-color: var(--cream);
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+  }
+
+  .hero-title .lum .kana {
+    font-family: 'Noto Serif JP', serif !important;
+    font-weight: 900;
+    color: var(--cream);
+    -webkit-text-fill-color: var(--cream);
+    margin-left: 0.15em;
   }
 
   .hero-subtitle {
@@ -1064,7 +1081,7 @@
 
     .carousel-section { padding: 48px 0; }
     .carousel-slide { min-width: 100%; padding: 0 4px; }
-    .carousel-btn { width: 36px; height: 36px; font-size: 15px; }
+  .carousel-btn { width: 36px; height: 36px; font-size: 15px; }
 
     .join-section { padding: 60px 20px; }
     .join-section h2 { font-size: clamp(50px, 15vw, 90px); }
@@ -1106,7 +1123,7 @@
 <!-- ─── NAV ─── -->
 <nav>
   <a class="nav-logo" href="#">
-    <span></span>DRUM REVOLUTION
+    <span></span>DRUM REVOLUTION LUM 来夢
   </a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
@@ -1203,7 +1220,7 @@
   <div class="hero-content">
     <div class="hero-kana">太鼓 ・ 革命</div>
     <h1 class="hero-title">
-      DRUM<span class="rev">REVOLUTION</span>
+      DRUM<span class="rev">REVOLUTION</span><span class="lum">LUM <span class="kana">来夢</span></span>
     </h1>
     <p class="hero-subtitle">Taiko Drumming · San Francisco Bay Area</p>
     <div class="hero-cta">
@@ -1262,7 +1279,7 @@
       <p>Drum Revolution has grown into one of the largest taiko groups in the San Francisco Bay Area, offering classes and workshops in six locations: Emeryville, Millbrae, Palo Alto, Los Altos, Milpitas, and Los Gatos. The group performs all over the Bay Area, with major appearances at the San Francisco Cherry Blossom Festival, the Cupertino Cherry Blossom Festival, the Millbrae Japanese Culture Festival, for the Oakland Earthquakes, at the Rugby World Cup Sevens, and for various festivals, firms, schools, and cities across the Bay Area.</p>
     </div>
     <div class="about-lower-image">
-      <img src="images/100-Drum Revolution Shinnenkai 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC09815.jpg" alt="Drum Revolution rehearsal" style="width:100%;height:100%;object-fit:cover;display:block;">
+      <img src="images/100-Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC09815.jpg" alt="Drum Revolution rehearsal" style="width:100%;height:100%;object-fit:cover;display:block;">
     </div>
   </div>
   <div class="stats">
@@ -1346,13 +1363,14 @@
 
 <!-- ─── BANNER IMAGE ─── -->
 <div class="banner-image">
-  <img src="images/376-Drum Revolution Shinnenkai 2026 - 2026-01-18 - Mark Shigenaga -DSC04052.jpg" alt="Drum Revolution performance" style="width:100%;height:100%;object-fit:cover;display:block;">
+  <img src="images/376-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04052.jpg" alt="Drum Revolution performance" style="width:100%;height:100%;object-fit:cover;display:block;">
 </div>
 
 <style>
   .banner-image {
     width: 100%;
     height: 500px;
+    min-height: 50vh;
     background: var(--charcoal);
     position: relative;
     overflow: hidden;
@@ -1360,10 +1378,10 @@
 
   .banner-image img {
     position: absolute;
-    top: -20%;
+    top: -30%;
     left: 0;
     width: 100%;
-    height: 140%;
+    height: 160%;
     object-fit: cover;
     will-change: transform;
   }
@@ -1601,44 +1619,144 @@
       <!-- Slide 1 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/042-Drum Revolution Shinnenkai 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC09605.jpg" alt="Drum Revolution rehearsal">
+          <img src="images/042-Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC09605.jpg" alt="Drum Revolution rehearsal">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal · Jan 17, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
 
       <!-- Slide 2 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/054-Drum Revolution Shinnenkai 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC05919.jpg" alt="Drum Revolution rehearsal">
+          <img src="images/054-Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC05919.jpg" alt="Drum Revolution rehearsal">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal · Jan 17, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
 
       <!-- Slide 3 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/385-Drum Revolution Shinnenkai 2026 - 2026-01-18 - Mark Shigenaga -DSC04106.jpg" alt="Drum Revolution Shinnenkai 2026">
+          <img src="images/100-Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal - 2026-01-17 - Mark Shigenaga -DSC09815.jpg" alt="Drum Revolution rehearsal">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 Tech Rehearsal · Jan 17, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
 
       <!-- Slide 4 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/416-Drum Revolution Shinnenkai 2026 - 2026-01-18 - Mark Shigenaga -DSC04348.jpg" alt="Drum Revolution Shinnenkai 2026">
+          <img src="images/105-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC02399.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
 
       <!-- Slide 5 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/547-Drum Revolution Shinnenkai 2026 - 2026-01-18 - Mark Shigenaga -DSC05153.jpg" alt="Drum Revolution Shinnenkai 2026">
+          <img src="images/325-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC03794.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
 
       <!-- Slide 6 -->
       <div class="carousel-slide">
         <div class="carousel-placeholder">
-          <img src="images/555-Drum Revolution Shinnenkai 2026 - 2026-01-18 - Mark Shigenaga -DSC05199.jpg" alt="Drum Revolution Shinnenkai 2026">
+          <img src="images/376-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04052.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
         </div>
       </div>
+
+      <!-- Slide 7 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/385-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04106.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 8 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/416-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04348.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 9 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/423-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04395.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 10 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/490-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC04886.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 11 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/512-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC05008.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 12 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/545-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC05145.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 13 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/547-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC05153.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 14 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/555-Drum Revolution Shinnenkai 新年会 2026 - 2026-01-18 - Mark Shigenaga -DSC05199.jpg" alt="Drum Revolution Shinnenkai 新年会 2026">
+          <div class="carousel-hover-caption">Drum Revolution Shinnenkai 新年会 2026 · Jan 18, 2026 · Photo by Mark Shigenaga</div>
+        </div>
+      </div>
+
+      <!-- Slide 15 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/Cherry Blossom Festival by justlai87 on IG.jpg" alt="Drum Revolution at the Cherry Blossom Festival">
+          <div class="carousel-hover-caption">Cherry Blossom Festival · Photo by @justlai87</div>
+        </div>
+      </div>
+
+      <!-- Slide 16 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/Cherry Blossom Festival parade.jpeg" alt="Drum Revolution at the Cherry Blossom Festival">
+          <div class="carousel-hover-caption">Cherry Blossom Festival parade · Photo by @justlai87</div>
+        </div>
+      </div>
+
+      <!-- Slide 17 -->
+      <div class="carousel-slide">
+        <div class="carousel-placeholder">
+          <img src="images/Cherry Blossom parade float by justlai87 on IG.jpg" alt="Drum Revolution at the Cherry Blossom Festival">
+          <div class="carousel-hover-caption">Cherry Blossom parade float · Photo by @justlai87</div>
+        </div>
+      </div>
+
+    
+
+    
+
+    
 
     </div><!-- /.carousel-track -->
 
@@ -1706,6 +1824,29 @@
     position: absolute;
     inset: 0;
     background: radial-gradient(ellipse at center, rgba(200,24,27,0.07) 0%, transparent 70%);
+  }
+
+
+  .carousel-hover-caption {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 14px 18px;
+    background: linear-gradient(to top, rgba(13,10,7,0.92) 0%, rgba(13,10,7,0.7) 60%, rgba(13,10,7,0) 100%);
+    color: var(--cream);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    line-height: 1.45;
+    text-align: left;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .carousel-placeholder:hover .carousel-hover-caption {
+    opacity: 1;
+    transform: translateY(0);
   }
 
   .carousel-icon {
@@ -1776,53 +1917,51 @@
 <script>
   (function() {
     var track    = document.getElementById('carouselTrack');
-    var slides   = Array.from(track.querySelectorAll('.carousel-slide'));
     var prevBtn  = document.getElementById('carouselPrev');
     var nextBtn  = document.getElementById('carouselNext');
     var dotsWrap = document.getElementById('carouselDots');
-    var total    = slides.length;
-    var current  = 0; // logical index into original slides
-    var isTransitioning = false;
+    var origSlides = Array.from(track.querySelectorAll('.carousel-slide'));
+    var total    = origSlides.length;
+    var current  = 0;
+    var jumping  = false;
 
-    function visibleCount() {
+    function vc() {
       if (window.innerWidth <= 560) return 1;
       if (window.innerWidth <= 900) return 2;
       return 3;
     }
 
-    // Clone slides for infinite loop: append clones at end, prepend clones at start
-    function buildClones() {
-      // Remove any existing clones
+    // Clone all slides before and after for seamless wrap
+    function buildTrack() {
+      // Remove old clones
       track.querySelectorAll('.carousel-clone').forEach(function(el) { el.remove(); });
-      var vc = visibleCount();
-      // Prepend last `vc` slides as clones at the front
-      for (var i = total - 1; i >= total - vc; i--) {
-        var clone = slides[i].cloneNode(true);
-        clone.classList.add('carousel-clone');
-        track.insertBefore(clone, track.firstChild);
-      }
-      // Append first `vc` slides as clones at the end
-      for (var j = 0; j < vc; j++) {
-        var clone2 = slides[j].cloneNode(true);
-        clone2.classList.add('carousel-clone');
-        track.appendChild(clone2);
-      }
+      // Prepend clones of last `total` slides
+      origSlides.slice().reverse().forEach(function(s) {
+        var c = s.cloneNode(true);
+        c.classList.add('carousel-clone');
+        track.insertBefore(c, track.firstChild);
+      });
+      // Append clones of first `total` slides
+      origSlides.forEach(function(s) {
+        var c = s.cloneNode(true);
+        c.classList.add('carousel-clone');
+        track.appendChild(c);
+      });
     }
 
-    function allSlides() {
-      return Array.from(track.querySelectorAll('.carousel-slide'));
+    function slideWidth() {
+      return 100 / vc();
     }
 
-    function setPosition(idx, animate) {
-      var vc = visibleCount();
-      var all = allSlides();
-      var realIdx = vc + idx; // offset by number of prepended clones
-      var pct = (100 / vc) * realIdx;
-      if (!animate) {
-        track.style.transition = 'none';
-      } else {
-        track.style.transition = 'transform 0.5s cubic-bezier(0.4,0,0.2,1)';
-      }
+    // Real slides start at index `total` (after the prepended clones)
+    function offsetFor(idx) {
+      return (total + idx) * slideWidth();
+    }
+
+    function setTrack(pct, animated) {
+      track.style.transition = animated
+        ? 'transform 0.5s cubic-bezier(0.4,0,0.2,1)'
+        : 'none';
       track.style.transform = 'translateX(-' + pct + '%)';
     }
 
@@ -1832,11 +1971,44 @@
       });
     }
 
-    function goTo(idx, animate) {
-      if (animate === undefined) animate = true;
-      current = ((idx % total) + total) % total; // wrap within bounds
-      setPosition(current, animate);
+    function goTo(idx, animated) {
+      if (animated === undefined) animated = true;
+      current = ((idx % total) + total) % total;
+      setTrack(offsetFor(current), animated);
       updateDots();
+    }
+
+    // After each animated transition, if we're sitting on a clone, jump silently
+    track.addEventListener('transitionend', function() {
+      if (jumping) return;
+      // Check if we need to reset position (we're always on a real slide, so just ensure)
+      // This is a safety net — the math already handles it via modulo
+    });
+
+    function advance(dir) {
+      var next = current + dir;
+      // If going forward past last, animate to clone then jump
+      if (next >= total) {
+        jumping = true;
+        setTrack(offsetFor(next), true);
+        setTimeout(function() {
+          setTrack(offsetFor(0), false);
+          current = 0;
+          updateDots();
+          jumping = false;
+        }, 520);
+      } else if (next < 0) {
+        jumping = true;
+        setTrack(offsetFor(-1), true);
+        setTimeout(function() {
+          setTrack(offsetFor(total - 1), false);
+          current = total - 1;
+          updateDots();
+          jumping = false;
+        }, 520);
+      } else {
+        goTo(next, true);
+      }
     }
 
     // Build dots
@@ -1847,52 +2019,30 @@
         dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
         dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
         dot.addEventListener('click', (function(idx) {
-          return function() { goTo(idx); };
+          return function() { goTo(idx, true); };
         })(i));
         dotsWrap.appendChild(dot);
       }
     }
 
     function init() {
-      buildClones();
+      buildTrack();
       buildDots();
-      setPosition(current, false);
+      goTo(0, false);
     }
 
-    // After transition ends, silently jump if we're on a clone
-    track.addEventListener('transitionend', function() {
-      var vc = visibleCount();
-      if (current < 0) {
-        current = total - 1;
-        setPosition(current, false);
-      } else if (current >= total) {
-        current = 0;
-        setPosition(current, false);
-      }
-      updateDots();
-      isTransitioning = false;
-    });
+    prevBtn.addEventListener('click', function() { advance(-1); });
+    nextBtn.addEventListener('click', function() { advance(1); });
 
-    prevBtn.addEventListener('click', function() {
-      goTo(current - 1);
-    });
-    nextBtn.addEventListener('click', function() {
-      goTo(current + 1);
-    });
-
-    // Auto-advance every 4s
-    var timer = setInterval(function() {
-      goTo(current + 1);
-    }, 4000);
-
+    var timer = setInterval(function() { advance(1); }, 4000);
     track.addEventListener('mouseenter', function() { clearInterval(timer); });
     track.addEventListener('mouseleave', function() {
-      timer = setInterval(function() { goTo(current + 1); }, 4000);
+      timer = setInterval(function() { advance(1); }, 4000);
     });
 
     window.addEventListener('resize', function() {
-      buildClones();
-      setPosition(current, false);
+      buildTrack();
+      goTo(current, false);
     });
 
     init();
@@ -1911,7 +2061,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <h3>Drum Revolution</h3>
+      <h3>Drum Revolution LUM 来夢</h3>
       <p>Taiko drumming classes and performances across the San Francisco Bay Area. Rooted in tradition. Driven by revolution.</p>
     </div>
     <div class="footer-col">
@@ -2064,7 +2214,7 @@
     window.addEventListener('scroll', function() {
       var rect = banner.getBoundingClientRect();
       var scrolled = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-      var offset = (scrolled - 0.5) * 80;
+      var offset = (scrolled - 0.5) * 220;
       bannerImg.style.transform = 'translateY(' + offset + 'px)';
     }, { passive: true });
   }
